@@ -10,7 +10,8 @@
 10. B0s2khmbT9u0geKuOoVGW3JZKhndE3BG
 11. pYfOY6HwUsDj5rL9UvyhU7MCmv8vN5Ro
 12. GROozWPO8QyN0mGrjUkID0WCYkZiQxrN
-13. 
+13. qQYQiHOBPR8zR61qxYqX45quvihF2uzk
+14. 
 
 ## 5 Solution
 find . -ls | grep 1033
@@ -34,3 +35,14 @@ strings data.txt | grep "=" or base64 -d data.txt
 tr 'A-Za-z' 'N-ZA-Mn-za-m' < data.txt
 
 ## 12 Solution
+WORKDIR=$(mktemp -d) && cd "$WORKDIR"  
+nano decompress.sh  
+xxd -r ~/data.txt > data  
+bash decompress.sh  
+
+## 13 Solution
+cat sshkey.private  
+Copy to notepad on host and save  
+Use ssh -i C:\Users\james\Documents\BanditBash\Keys\sshkey.private bandit14@bandit.labs.overthewire.org  
+
+## 14 Solution
